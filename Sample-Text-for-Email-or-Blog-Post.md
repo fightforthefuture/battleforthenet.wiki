@@ -1,12 +1,12 @@
 **Sample Subjects:** 
 
-* The free and open Internet is at risk
-* This is the Battle for the Net 
-* Cable monopolies want to destroy Internet freedom
-* Internet freedom is under attack
-* The free and open Internet is under attack
-* Defend Internet freedom
-* The future of the free Internet needs you 
+    * The free and open Internet is at risk
+    * This is the Battle for the Net 
+    * Cable monopolies want to destroy Internet freedom
+    * Internet freedom is under attack
+    * The free and open Internet is under attack
+    * Defend Internet freedom
+    * The future of the free Internet needs you 
 
 
 Hi [FIRST NAME], 
